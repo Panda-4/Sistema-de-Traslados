@@ -1,0 +1,136 @@
+.top-bar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--surface-container);
+  padding-bottom: 1.5rem;
+}
+
+.top-bar-title {
+  display: flex;
+  align-items: center;
+}
+
+.system-title {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--primary);
+  letter-spacing: -0.02em;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.system-title span {
+  font-weight: 500;
+  color: var(--on-surface-variant);
+  font-size: 1.1rem;
+  margin-left: 0.35rem;
+}
+
+
+.top-bar-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.icon-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 0.75rem;
+  border: 1px solid var(--outline-variant);
+  background-color: var(--surface-container-lowest);
+  color: var(--on-surface-variant);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.icon-btn:hover {
+  background-color: var(--surface-container-low);
+  color: var(--primary);
+  border-color: var(--primary-fixed-dim);
+}
+
+.notification-btn {
+  position: relative;
+}
+
+.notification-dot {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 8px;
+  height: 8px;
+  background-color: #fca5a5; /* Naranja/Rojo claro como en la referencia */
+  border-radius: 50%;
+  border: 2px solid var(--surface-container-lowest);
+}
+
+.icon-btn:hover .notification-dot {
+  border-color: var(--surface-container-low);
+}
+
+.user-pill-container {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.35rem 0.75rem 0.35rem 0.35rem;
+  background-color: var(--surface-container-lowest);
+  border: 1px solid var(--outline-variant);
+  border-radius: 2rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.user-pill-container:hover {
+  background-color: var(--surface-container-low);
+  border-color: var(--primary-fixed-dim);
+}
+
+.user-avatar {
+  background-color: var(--surface-container);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.user-name {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--on-surface);
+  line-height: 1.2;
+}
+
+.user-role {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  color: var(--on-surface-variant);
+  line-height: 1.2;
+}
+
+.user-chevron {
+  color: var(--on-surface-variant);
+  margin-left: 0.25rem;
+  transition: transform 0.2s ease;
+}
+
+.user-pill-container:hover .user-chevron {
+  color: var(--primary);
+  transform: translateY(2px);
+}
